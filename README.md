@@ -24,7 +24,7 @@ Thème clair et sombre automatique (préférence système). Animations désactiv
 
 ## Tarifs
 
-Prix fixes facturés en F CFA : SMS 15 F en Côte d'Ivoire, 25 F ailleurs en Afrique ; WhatsApp 10 F partout.
+Prix fixes facturés en F CFA : SMS 15 F en Côte d'Ivoire, 25 F ailleurs en Afrique ; WhatsApp 10 F, sauf Maroc 20 F.
 Pays détecté via le fuseau horaire du navigateur (puis la langue), sinon Côte d'Ivoire. Le choix du visiteur est mémorisé.
 Le site doit être servi en HTTP (pas en `file://`) pour que `data/pricing.json` soit lu.
 

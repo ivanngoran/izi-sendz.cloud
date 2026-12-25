@@ -306,7 +306,7 @@
       "name": "Maroc",
       "currency": "MAD",
       "sms": 25,
-      "whatsapp": 10,
+      "whatsapp": 20,
       "timezones": ["Africa/Casablanca", "Africa/El_Aaiun"]
     },
     {
