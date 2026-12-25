@@ -16,6 +16,7 @@ npx serve .        # ou : python -m http.server 8000
 | `tarifs.html` | Prix du pays détecté (monnaie locale + EUR + USD), volume, grille des 54 pays |
 | `data/pricing.json` | Prix fixes par pays (F CFA) + taux de change, lus par le site |
 | `tools/update-rates.mjs` | `node tools/update-rates.mjs` : rafraîchit les taux du JSON |
+| `tools/render-prices.mjs` | `node tools/render-prices.mjs` : recopie les prix du JSON dans le HTML statique, à lancer après chaque changement de prix ou de taux (`npm run check` le vérifie) |
 | `developpeurs.html` | Contrat d'envoi, exemples cURL/JS/Python/PHP/C#, OTP avec repli, statuts |
 | `confidentialite.html`, `mentions-legales.html`, `404.html` | Pages annexes |
 | `assets/logo.png`, `assets/logo-mark.png` | Logo d'origine + version recadrée sur fond transparent |
