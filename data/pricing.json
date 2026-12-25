@@ -58,7 +58,7 @@
       "name": "Afrique du Sud",
       "currency": "ZAR",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Johannesburg"]
     },
     {
@@ -66,7 +66,7 @@
       "name": "Algérie",
       "currency": "DZD",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Algiers"]
     },
     {
@@ -74,7 +74,7 @@
       "name": "Angola",
       "currency": "AOA",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Luanda"]
     },
     {
@@ -82,7 +82,7 @@
       "name": "Botswana",
       "currency": "BWP",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Gaborone"]
     },
     {
@@ -90,7 +90,7 @@
       "name": "Burkina Faso",
       "currency": "XOF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Ouagadougou"]
     },
     {
@@ -98,7 +98,7 @@
       "name": "Burundi",
       "currency": "BIF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Bujumbura"]
     },
     {
@@ -106,7 +106,7 @@
       "name": "Bénin",
       "currency": "XOF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Porto-Novo"]
     },
     {
@@ -114,7 +114,7 @@
       "name": "Cameroun",
       "currency": "XAF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Douala"]
     },
     {
@@ -122,7 +122,7 @@
       "name": "Cap-Vert",
       "currency": "CVE",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Atlantic/Cape_Verde"]
     },
     {
@@ -130,7 +130,7 @@
       "name": "Centrafrique",
       "currency": "XAF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Bangui"]
     },
     {
@@ -138,7 +138,7 @@
       "name": "Comores",
       "currency": "KMF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Indian/Comoro"]
     },
     {
@@ -146,7 +146,7 @@
       "name": "Congo",
       "currency": "XAF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Brazzaville"]
     },
     {
@@ -154,7 +154,7 @@
       "name": "Côte d'Ivoire",
       "currency": "XOF",
       "sms": 15,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Abidjan"]
     },
     {
@@ -162,7 +162,7 @@
       "name": "Djibouti",
       "currency": "DJF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Djibouti"]
     },
     {
@@ -170,7 +170,7 @@
       "name": "Égypte",
       "currency": "EGP",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Cairo"]
     },
     {
@@ -178,7 +178,7 @@
       "name": "Érythrée",
       "currency": "ERN",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Asmara"]
     },
     {
@@ -186,7 +186,7 @@
       "name": "Eswatini",
       "currency": "SZL",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Mbabane"]
     },
     {
@@ -194,7 +194,7 @@
       "name": "Éthiopie",
       "currency": "ETB",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Addis_Ababa"]
     },
     {
@@ -202,7 +202,7 @@
       "name": "Gabon",
       "currency": "XAF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Libreville"]
     },
     {
@@ -210,7 +210,7 @@
       "name": "Gambie",
       "currency": "GMD",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Banjul"]
     },
     {
@@ -218,7 +218,7 @@
       "name": "Ghana",
       "currency": "GHS",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Accra"]
     },
     {
@@ -226,7 +226,7 @@
       "name": "Guinée",
       "currency": "GNF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Conakry"]
     },
     {
@@ -234,7 +234,7 @@
       "name": "Guinée équatoriale",
       "currency": "XAF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Malabo"]
     },
     {
@@ -242,7 +242,7 @@
       "name": "Guinée-Bissau",
       "currency": "XOF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Bissau"]
     },
     {
@@ -250,7 +250,7 @@
       "name": "Kenya",
       "currency": "KES",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Nairobi"]
     },
     {
@@ -258,7 +258,7 @@
       "name": "Lesotho",
       "currency": "LSL",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Maseru"]
     },
     {
@@ -266,7 +266,7 @@
       "name": "Liberia",
       "currency": "LRD",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Monrovia"]
     },
     {
@@ -274,7 +274,7 @@
       "name": "Libye",
       "currency": "LYD",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Tripoli"]
     },
     {
@@ -282,7 +282,7 @@
       "name": "Madagascar",
       "currency": "MGA",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Indian/Antananarivo"]
     },
     {
@@ -290,7 +290,7 @@
       "name": "Malawi",
       "currency": "MWK",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Blantyre"]
     },
     {
@@ -298,7 +298,7 @@
       "name": "Mali",
       "currency": "XOF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Bamako"]
     },
     {
@@ -306,7 +306,7 @@
       "name": "Maroc",
       "currency": "MAD",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 20,
       "timezones": ["Africa/Casablanca", "Africa/El_Aaiun"]
     },
     {
@@ -314,7 +314,7 @@
       "name": "Maurice",
       "currency": "MUR",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Indian/Mauritius"]
     },
     {
@@ -322,7 +322,7 @@
       "name": "Mauritanie",
       "currency": "MRU",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Nouakchott"]
     },
     {
@@ -330,7 +330,7 @@
       "name": "Mozambique",
       "currency": "MZN",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Maputo"]
     },
     {
@@ -338,7 +338,7 @@
       "name": "Namibie",
       "currency": "NAD",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Windhoek"]
     },
     {
@@ -346,7 +346,7 @@
       "name": "Niger",
       "currency": "XOF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Niamey"]
     },
     {
@@ -354,7 +354,7 @@
       "name": "Nigeria",
       "currency": "NGN",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Lagos"]
     },
     {
@@ -362,7 +362,7 @@
       "name": "Ouganda",
       "currency": "UGX",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Kampala"]
     },
     {
@@ -370,7 +370,7 @@
       "name": "RD Congo",
       "currency": "CDF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Kinshasa", "Africa/Lubumbashi"]
     },
     {
@@ -378,7 +378,7 @@
       "name": "Rwanda",
       "currency": "RWF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Kigali"]
     },
     {
@@ -386,7 +386,7 @@
       "name": "Sao Tomé-et-Principe",
       "currency": "STN",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Sao_Tome"]
     },
     {
@@ -394,7 +394,7 @@
       "name": "Seychelles",
       "currency": "SCR",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Indian/Mahe"]
     },
     {
@@ -402,7 +402,7 @@
       "name": "Sierra Leone",
       "currency": "SLE",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Freetown"]
     },
     {
@@ -410,7 +410,7 @@
       "name": "Somalie",
       "currency": "SOS",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Mogadishu"]
     },
     {
@@ -418,7 +418,7 @@
       "name": "Soudan",
       "currency": "SDG",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Khartoum"]
     },
     {
@@ -426,7 +426,7 @@
       "name": "Soudan du Sud",
       "currency": "SSP",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Juba"]
     },
     {
@@ -434,7 +434,7 @@
       "name": "Sénégal",
       "currency": "XOF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Dakar"]
     },
     {
@@ -442,7 +442,7 @@
       "name": "Tanzanie",
       "currency": "TZS",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Dar_es_Salaam"]
     },
     {
@@ -450,7 +450,7 @@
       "name": "Tchad",
       "currency": "XAF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Ndjamena"]
     },
     {
@@ -458,7 +458,7 @@
       "name": "Togo",
       "currency": "XOF",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Lome"]
     },
     {
@@ -466,7 +466,7 @@
       "name": "Tunisie",
       "currency": "TND",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Tunis"]
     },
     {
@@ -474,7 +474,7 @@
       "name": "Zambie",
       "currency": "ZMW",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Lusaka"]
     },
     {
@@ -482,7 +482,7 @@
       "name": "Zimbabwe",
       "currency": "ZWG",
       "sms": 25,
-      "whatsapp": 5,
+      "whatsapp": 10,
       "timezones": ["Africa/Harare"]
     }
   ]
